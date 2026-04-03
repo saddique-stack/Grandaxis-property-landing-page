@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>GrandAxis Property | Premium UK Real Estate</title>
+  <!-- Google Fonts: Clean, Bold & Modern -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5 CSS + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- Sticky Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#home">GrandAxis <span>Property</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+        <li class="nav-item"><a class="nav-link" href="#featured">Buy</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Rent</a></li>
+        <li class="nav-item"><a class="nav-link" href="#cta">Sell</a></li>
+        <li class="nav-item"><a class="nav-link" href="#agents">Agents</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn btn-list-property" href="#"> List Your Property</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section (no search inside) -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content text-center text-lg-start" data-aos="fade-up">
+      <h1>Find Your Dream Property<br> in the UK</h1>
+      <p class="mt-3">Buy, sell, or rent premium properties across London, Manchester & Birmingham</p>
+    </div>
+  </div>
+</section>
+
+<!-- Search Bar - positioned below hero, compact -->
+<div class="search-wrapper" id="search">
+  <div class="container">
+    <div class="search-card-compact" data-aos="fade-up" data-aos-delay="100">
+      <div class="row g-3 align-items-end">
+        <div class="col-md-4">
+          <label class="form-label fw-semibold small text-uppercase text-secondary">Location</label>
+          <select class="form-select form-select-sm-custom">
+            <option>London, Greater London</option>
+            <option>Manchester, North West</option>
+            <option>Birmingham, West Midlands</option>
+            <option>Liverpool, Merseyside</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label fw-semibold small text-uppercase text-secondary">Property Type</label>
+          <select class="form-select form-select-sm-custom">
+            <option>Any Type</option>
+            <option>Apartment</option>
+            <option>House</option>
+            <option>Penthouse</option>
+            <option>Luxury Villa</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label fw-semibold small text-uppercase text-secondary">Price Range</label>
+          <select class="form-select form-select-sm-custom">
+            <option>£200k - £500k</option>
+            <option>£500k - £1M</option>
+            <option>£1M - £2.5M</option>
+            <option>£2.5M+</option>
+          </select>
+        </div>
+        <div class="col-md-2">
+          <button class="btn btn-search-sm"><i class="fas fa-search me-2"></i>Search</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Statistics Section with animated counters -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <div class="row text-center g-4">
+      <div class="col-md-4" data-aos="zoom-in">
+        <div class="stat-card">
+          <div class="stat-number"><span class="counter" data-target="1250">0</span>+</div>
+          <p class="mt-2 fw-semibold text-dark">Properties Listed</p>
+          <i class="fas fa-building" style="color: var(--gold);"></i>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+        <div class="stat-card">
+          <div class="stat-number"><span class="counter" data-target="980">0</span>+</div>
+          <p class="mt-2 fw-semibold text-dark">Happy Clients</p>
+          <i class="fas fa-smile" style="color: var(--gold);"></i>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="stat-card">
+          <div class="stat-number"><span class="counter" data-target="48">0</span>+</div>
+          <p class="mt-2 fw-semibold text-dark">Expert Agents</p>
+          <i class="fas fa-user-tie" style="color: var(--gold);"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Properties Section (realistic UK house images) -->
+<section id="featured" class="py-5 bg-light" style="background-color: var(--gray-bg);">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title gold-underline">Featured Properties</h2>
+      <p class="text-secondary mt-3">Handpicked luxury homes across prime UK locations</p>
+    </div>
+    <div class="row g-4">
+      <!-- Card 1 - London townhouse realistic -->
+      <div class="col-md-6 col-lg-4" data-aos="flip-up">
+        <div class="property-card">
+          <img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=600" class="property-img" alt="London luxury home">
+          <div class="p-3">
+            <div class="price mb-2">£2,450,000</div>
+            <h5 class="fw-bold">Chelsea Townhouse</h5>
+            <p class="text-muted small"><i class="fas fa-map-marker-alt"></i> London, SW3</p>
+            <div class="property-details d-flex justify-content-between mt-2">
+              <span><i class="fas fa-bed"></i> 5 Beds</span>
+              <span><i class="fas fa-bath"></i> 4 Baths</span>
+              <span><i class="fas fa-arrows-alt"></i> 3,200 sqft</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 2 - Manchester modern apartment -->
+      <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="100">
+        <div class="property-card">
+          <img src="https://images.pexels.com/photos/186077/pexels-photo-186077.jpeg?auto=compress&cs=tinysrgb&w=600" class="property-img" alt="Manchester city apartment">
+          <div class="p-3">
+            <div class="price mb-2">£895,000</div>
+            <h5 class="fw-bold">Deansgate Penthouse</h5>
+            <p class="text-muted small"><i class="fas fa-map-marker-alt"></i> Manchester, M3</p>
+            <div class="property-details d-flex justify-content-between mt-2">
+              <span><i class="fas fa-bed"></i> 3 Beds</span>
+              <span><i class="fas fa-bath"></i> 2 Baths</span>
+              <span><i class="fas fa-arrows-alt"></i> 1,850 sqft</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 3 - Birmingham Georgian home -->
+      <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="200">
+        <div class="property-card">
+          <img src="https://images.pexels.com/photos/210617/pexels-photo-210617.jpeg?auto=compress&cs=tinysrgb&w=600" class="property-img" alt="Birmingham luxury manor">
+          <div class="p-3">
+            <div class="price mb-2">£1,250,000</div>
+            <h5 class="fw-bold">Edgbaston Manor</h5>
+            <p class="text-muted small"><i class="fas fa-map-marker-alt"></i> Birmingham, B15</p>
+            <div class="property-details d-flex justify-content-between mt-2">
+              <span><i class="fas fa-bed"></i> 6 Beds</span>
+              <span><i class="fas fa-bath"></i> 5 Baths</span>
+              <span><i class="fas fa-arrows-alt"></i> 4,100 sqft</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title gold-underline">Premium Services</h2>
+      <p class="text-secondary">Tailored real estate solutions across the UK</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-right">
+        <div class="service-card">
+          <div class="service-icon mx-auto"><i class="fas fa-home"></i></div>
+          <h5 class="fw-bold mt-3">Buy Property</h5>
+          <p class="text-muted">Curated portfolio of luxury homes, penthouses & investment properties in prime locations.</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="service-card">
+          <div class="service-icon mx-auto"><i class="fas fa-chart-line"></i></div>
+          <h5 class="fw-bold mt-3">Sell Property</h5>
+          <p class="text-muted">Expert valuation, premium marketing & access to high-net-worth buyers nationwide.</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-left">
+        <div class="service-card">
+          <div class="service-icon mx-auto"><i class="fas fa-key"></i></div>
+          <h5 class="fw-bold mt-3">Rent Property</h5>
+          <p class="text-muted">Full management service for landlords & exclusive rentals in London, Manchester & beyond.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us Section -->
+<section class="py-5 bg-light" style="background-color: var(--gray-bg);">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <h2 class="section-title gold-underline">Why Choose Us</h2>
+        <div class="mt-4">
+          <div class="d-flex mb-4">
+            <i class="fas fa-check-circle fs-2 me-3" style="color: var(--gold);"></i>
+            <div><h5 class="fw-bold">Verified Listings</h5><p class="text-muted">Every property is vetted, genuine & accurate — no fake ads.</p></div>
+          </div>
+          <div class="d-flex mb-4">
+            <i class="fas fa-handshake fs-2 me-3" style="color: var(--gold);"></i>
+            <div><h5 class="fw-bold">Trusted Agents</h5><p class="text-muted">ARLA certified, local experts with years of UK market experience.</p></div>
+          </div>
+          <div class="d-flex">
+            <i class="fas fa-bolt fs-2 me-3" style="color: var(--gold);"></i>
+            <div><h5 class="fw-bold">Fast Transactions</h5><p class="text-muted">Streamlined conveyancing & digital contracts — close deals faster.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 text-center" data-aos="fade-left">
+        <img src="https://images.pexels.com/photos/164522/pexels-photo-164522.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Modern UK home interior" class="img-fluid rounded-4 shadow-lg" style="max-height: 380px; object-fit: cover; width: 100%;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Agents Section -->
+<section id="agents" class="py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title gold-underline">Meet Our Expert Agents</h2>
+      <p class="text-secondary">Dedicated professionals with unrivalled local knowledge</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="zoom-in-up">
+        <div class="agent-card">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" class="agent-img" alt="Agent">
+          <div class="p-3">
+            <h5 class="fw-bold mt-2">Eleanor Clarke</h5>
+            <p class="text-gold" style="color: var(--gold);">Senior Luxury Consultant</p>
+            <small class="text-muted">London Prime</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="100">
+        <div class="agent-card">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" class="agent-img" alt="Agent">
+          <div class="p-3">
+            <h5 class="fw-bold mt-2">James Harrington</h5>
+            <p class="text-gold" style="color: var(--gold);">Regional Director</p>
+            <small class="text-muted">Manchester & North West</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="200">
+        <div class="agent-card">
+          <img src="https://randomuser.me/api/portraits/women/45.jpg" class="agent-img" alt="Agent">
+          <div class="p-3">
+            <h5 class="fw-bold mt-2">Sophia Khan</h5>
+            <p class="text-gold" style="color: var(--gold);">Property Investment Expert</p>
+            <small class="text-muted">Birmingham & Midlands</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="py-5 bg-light" style="background-color: var(--gray-bg);">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title gold-underline">Client Love</h2>
+      <p class="text-secondary">Real stories from our premium clients</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-right">
+        <div class="testimonial-card">
+          <i class="fas fa-quote-left fa-2x mb-3" style="color: var(--gold); opacity: 0.5;"></i>
+          <p class="testimonial-text">"GrandAxis helped us secure our dream Chelsea apartment within weeks. Exceptional service and market insights."</p>
+          <div class="mt-3"><strong>— Victoria Ashworth</strong><div class="small text-muted">Buyer, London</div></div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="testimonial-card">
+          <i class="fas fa-quote-left fa-2x mb-3" style="color: var(--gold); opacity: 0.5;"></i>
+          <p class="testimonial-text">"Selling my Manchester property was seamless. Their marketing reached serious buyers and achieved above asking price."</p>
+          <div class="mt-3"><strong>— Daniel Okonkwo</strong><div class="small text-muted">Seller, Manchester</div></div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-left">
+        <div class="testimonial-card">
+          <i class="fas fa-quote-left fa-2x mb-3" style="color: var(--gold); opacity: 0.5;"></i>
+          <p class="testimonial-text">"Renting through GrandAxis was hassle-free. The team is professional, responsive, and genuinely cares."</p>
+          <div class="mt-3"><strong>— Priya Sharma</strong><div class="small text-muted">Tenant, Birmingham</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Call To Action Section -->
+<section id="cta" class="py-5">
+  <div class="container">
+    <div class="cta-section text-center text-white" data-aos="flip-up">
+      <h2 class="fw-bold mb-3">Discover Luxury Living Across the UK</h2>
+      <p class="mb-4 opacity-75">Explore exclusive properties in London, Manchester & Birmingham today.</p>
+      <a href="#" class="btn btn-light px-5 py-3 rounded-pill fw-bold" style="color: var(--dark-blue); background: white;">Browse Properties →</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="contact" class="pt-5 pb-4">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-md-4">
+        <h4 class="fw-bold text-white">GrandAxis <span style="color: var(--gold);">Property</span></h4>
+        <p class="small mt-2">Premium UK real estate agency connecting you to the finest homes, investment properties, and expert guidance.</p>
+        <div class="social-icons mt-3">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="col-md-2">
+        <h6 class="fw-bold text-white">Quick Links</h6>
+        <ul class="list-unstyled small">
+          <li><a href="#" class="text-white-50 text-decoration-none">Buy</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">Rent</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">Sell</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">Agents</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6 class="fw-bold text-white">Contact</h6>
+        <ul class="list-unstyled small">
+          <li><i class="fas fa-phone-alt me-2" style="color: var(--gold);"></i> +44 20 7946 0138</li>
+          <li><i class="fas fa-envelope me-2" style="color: var(--gold);"></i> hello@grandaxis.co.uk</li>
+          <li><i class="fas fa-map-marker-alt me-2" style="color: var(--gold);"></i> Berkeley Square, Mayfair, London W1J</li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6 class="fw-bold text-white">Newsletter</h6>
+        <div class="input-group">
+          <input type="email" class="form-control form-control-sm bg-dark border-0 text-white" placeholder="Email">
+          <button class="btn btn-sm" style="background: var(--gold); color: #0a2540;">→</button>
+        </div>
+        <p class="small text-white-50 mt-2">Get exclusive property alerts.</p>
+      </div>
+    </div>
+    <hr class="mt-4 opacity-25">
+    <div class="text-center small text-white-50">© 2025 GrandAxis Property. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="./index.js"></script>
+</body>
+</html>
